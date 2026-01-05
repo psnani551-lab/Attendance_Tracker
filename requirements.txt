@@ -1,0 +1,11 @@
+# Attendance Tracking System v0.1 - Auto-generated
+
+numpy>=1.21.0
+pandas>=2.0.0
+openpyxl>=3.0.0
+opencv-python>=4.8.0
+face_recognition>=1.3.0
+face-recognition-models>=0.3.0
+pyttsx3>=2.90
+python_dotenv>=1.0.0
+colorama>=0.4.0

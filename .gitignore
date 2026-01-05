@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+attendance_files/*.xlsx
+student_data/students_backup_*.json
+student_data/lbph_model.yml
+student_data/label_map.json
+registration_images/
+faces_to_scan/
